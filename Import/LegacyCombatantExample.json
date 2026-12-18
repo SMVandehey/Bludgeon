@@ -1,0 +1,28 @@
+{
+  "name": "Arcadian Cadet",
+  "cost": 5,
+  "health": 5,
+  "image": "arcadian_cadet.png",
+  "range": 2,
+  "movement_speed": 2,
+  "upkeep": 2,
+  "research": -1,
+  "rarity": "C",
+  "background": {
+    "country": "Arcadian",
+    "profession": "Soldier"
+  },
+  "proficiencies": [
+    "Blades",
+    "Firearms",
+    "Armor"
+  ],
+  "keywords": [
+    {
+      "name": "Charge",
+      "value": 1
+    }
+  ],
+  "additionalInfo": "",
+  "flavorText": "I give up, Cadet before being slashed down"
+}

@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bludgeon.local/schemas/combatant.schema.json",
+  "title": "Combatant Card",
+  "description": "Machine-readable representation of a Bludgeon combatant card.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "cost",
+    "health",
+    "image",
+    "range",
+    "movement_speed",
+    "upkeep",
+    "research",
+    "rarity",
+    "background",
+    "proficiencies",
+    "keywords",
+    "additionalInfo",
+    "flavorText"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cost": {
+      "type": "integer"
+    },
+    "health": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "image": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*\\.[a-z0-9]+$"
+    },
+    "range": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "movement_speed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "upkeep": {
+      "type": "integer"
+    },
+    "research": {
+      "type": "integer"
+    },
+    "rarity": {
+      "type": "string",
+      "minLength": 1
+    },
+    "background": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "country",
+        "profession"
+      ],
+      "properties": {
+        "country": {
+          "type": "string"
+        },
+        "profession": {
+          "type": "string"
+        }
+      }
+    },
+    "proficiencies": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "value"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "value": {
+            "type": [
+              "integer",
+              "number",
+              "string",
+              "boolean",
+              "null"
+            ]
+          }
+        }
+      },
+      "uniqueItems": true
+    },
+    "additionalInfo": {
+      "type": "string"
+    },
+    "flavorText": {
+      "type": "string"
+    }
+  }
+}

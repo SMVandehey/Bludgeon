@@ -3,8 +3,7 @@
 Bludgeon is a light weight and flexible TCG system designed to played alongside an ongoing TTRPG campaign. In Bludgeon, players and game masters are encouraged to be creative, creating their own cards
 and encounters that match the setting, themes, and story needs of their individual campaigns. In Bludgeon, players can build collections, create decks, and fight friends and foes alike in a trading card game that becomes that becomes part of the story.
 
-Bludgeon comes with a web based client built using [[ things Sarah will decide later ]], allowing players across locations to seamlessly play together. The web client contains two modes, manual and automatic. In Automatic mode, players can use a wide variety of 
-pre-programmed Bludgeon cards, and in Manual Mode users can use any custom created cards with the flexibility to manually adjust game attributes as needed.
+Bludgeon comes with a web based client built using Phaser/Typescript, ASP.NET core and SQLite, allowing players across locations to seamlessly play together. The web client contains two modes, manual and automatic. In Automatic mode, players can use a wide variety of pre-programmed Bludgeon cards, and in Manual Mode users can use any custom created cards with the flexibility to manually adjust game attributes as needed.
 
 ## Deck collections
 Each player has a collection of cards which can be used to create decks which they within the campaign story and can be used to create decks. 
