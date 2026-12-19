@@ -22,7 +22,7 @@ Decks can contain [[ Valeon to input here]] cards and contain the following elem
 ## Gameplay
 The game is played on a game board, with players alternating turns. There can be 2-5 players
 
-### Win/loss condditions
+### Win/loss conditions
 The player wins when they are the last player standing.
 
 A player can lose when their hero's life total is reduced below 0 or when their capital city is captured.
@@ -36,7 +36,7 @@ The game board is a [[ X by X]] rectangle containing zones. Each zone contains a
 1. Every game begins with each zone on game board being randomly assigned terrain cards from the encounter terrain deck.
 2. Each player places there capital city and there hero onto a zone (hero and city goes into the same zone, the zone must be in the row closest to the player)
 3. Each player draws [[ x cards]]
-4. Determine which hero card amonst the players has the highest initative. That player goes first.
+4. Determine which hero card amongst the players has the highest initiative. That player goes first.
 
 ### Turn cycle
 
@@ -44,22 +44,22 @@ Upkeep -> Action Phase -> End phase
 
 Upkeep
 * Income is added to the players currency total
-* Research points are added acording to the player's cumalitive resarch score
-* Begining of turn effects of cards, terrain, etc are resolved. The active player can choose in which order theese effects are resolved.
+* Research points are added according to the player's cumulative research score
+* Beginning of turn effects of cards, terrain, etc are resolved. The active player can choose in which order these effects are resolved.
 
 Action Phase - The player can execute these actions is any order and execute them any number of times given they meet all other requirements
 * Move - players can move each of the combatants they control up to their movement score, once per combatant per turn
-* Action: players can choose one of the following actions once per combantant per turn 
+* Action: players can choose one of the following actions once per combatant per turn 
     * Attack - Combatants deal damage to each other equal to their power. 
     * Build - A combatant taking the build action reduces a buildings build timer by 1. If the build timer is <= 0, the card is flipped up. 
     * Explore - [[ ???]]
 
-* Play cards from hand - a player can play any number of cards from their hand as long as they have enoough currency to pay the cost.
+* Play cards from hand - a player can play any number of cards from their hand as long as they have enough currency to pay the cost.
     * When the card is played, reduce the player's income by the card's cost statistic. 
 * Draw Card
     * If the player has drawn 0 cards this turn - they can pay 2 research points to draw a card
     * If the player has drawn 1 or more cards this turn they can pay 4 research points to draw a card
-    * If the player has darwn 2 or more cards this they can pay 6 research points to draw a card
+    * If the player has drawn 2 or more cards this they can pay 6 research points to draw a card
 * Capture
     * A combatant can take control of an opposing building if they have a the *Capture* keyword
 

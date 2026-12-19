@@ -26,7 +26,7 @@ Use the `legacy-card-import` agent skill for all extraction and conversion work.
 - Keep source PDFs separate from the generated card assets.
 - Store each generated card under `import/cards/` as a JSON/artwork-image pair with identical snake_case filenames.
 - Crop the attached or rendered card image to artwork only; never copy the full card or its text and border chrome.
-- Use direct PDF text extraction first. Inspect rendered pages or call OCR when text extraction is missing or unreliable.
+- Use direct PDF text extraction first. Inspect rendered pages when text extraction is missing or unreliable.
 
 ## Workflow
 
@@ -45,6 +45,7 @@ Use the `legacy-card-import` agent skill for all extraction and conversion work.
 
 - Use `web` to obtain PDF URLs and source context.
 - Use `execute` to download files and run local PDF extraction or validation utilities.
+- Use Pillow (`PIL`) through `execute` for image inspection, grid splitting, exact-coordinate cropping, edge verification, and PNG export. Pillow is declared in `requirements.txt`.
 - Use `read` and `search` to inspect the template, schema, and existing cards.
 - Use `edit` to create or update JSON output files.
 

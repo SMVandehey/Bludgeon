@@ -1,6 +1,6 @@
 ---
 name: legacy-card-import
-description: "Import legacy combatant card PDFs into machine-readable Bludgeon JSON. Use for PDF card conversion, combatant transcription, OCR review, and schema validation."
+description: "Import legacy combatant card PDFs into machine-readable Bludgeon JSON. Use for PDF card conversion, combatant transcription, and schema validation."
 argument-hint: "Provide a PDF path or URL and the destination for the JSON output"
 user-invocable: true
 disable-model-invocation: false
@@ -21,6 +21,14 @@ disable-model-invocation: false
 - Legacy example: `Import/LegacyCombatantExample.json`
 - Legacy example image: `Import/LegacyCombatantExample.png`
 - Generated card assets: `cards/<snake_case_card_name>.json` and `cards/<snake_case_card_name>.<image_extension>`
+- Image tooling dependency: `Pillow>=12.0.0` in `requirements.txt`
+
+## Image Tool
+
+- Use Pillow (`PIL`) for image splitting, cropping, resizing, format conversion, and PNG export.
+- Open sources with `Image.open(...)`, create crops with `Image.crop(...)`, and save artwork with `save(..., format="PNG")` when exporting a PNG.
+- Document exact source-pixel crop coordinates for every layout. Do not replace known bounds with visual-only estimates.
+- Inspect the exported image edges after cropping; re-crop when any card border, frame, text, or unrelated padding remains.
 
 ## Conversion Procedure
 
@@ -48,6 +56,7 @@ disable-model-invocation: false
    - Store blank text areas as `""`; do not invent missing values.
 5. Write one JSON object per card and one matching artwork image in `import/cards/`. Convert the card name to lowercase snake_case for both filenames, for example `arcadian_cadet.json` and `arcadian_cadet.png`.
 6. Crop attached or rendered card images to the artwork region only. Do not copy the full card image or include the title, cost, health, stat row, rarity, background, proficiency, keyword, flavor-text, additional-information, or card-border areas.
+   - Use Pillow for splitting, cropping, and saving the final artwork PNG.
    - Trim to the character or scene silhouette and remove all surrounding card-frame padding.
    - Do not leave border lines, corner arcs, stat-row fragments, white/cream gutters, or duplicate edge fragments in the exported PNG.
    - Inspect every output edge: if the left, right, top, or bottom edge contains a card border or unrelated frame color, shrink the crop and recheck.
