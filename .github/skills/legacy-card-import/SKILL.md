@@ -16,7 +16,7 @@ disable-model-invocation: false
 
 ## Project Files
 
-- Card field template: `Documentation/Card Definitions/CombatantTemplate.md`
+- Card field template: the Combatant section in `Documentation/Card Definitions/CardTemplates.md`
 - Combatant JSON schema: `Import/Combatant.schema.json`
 - Legacy example: `Import/LegacyCombatantExample.json`
 - Legacy example image: `Import/LegacyCombatantExample.png`
@@ -37,6 +37,7 @@ disable-model-invocation: false
 3. Read the card fields in the order defined by the combatant template:
    - name
    - cost
+   - health
    - image
    - range
    - movement_speed
@@ -54,7 +55,7 @@ disable-model-invocation: false
    - Preserve the image-derived order of proficiencies and keywords.
    - Represent keywords as objects with `name` and `value` fields.
    - Store blank text areas as `""`; do not invent missing values.
-5. Write one JSON object per card and one matching artwork image in `import/cards/`. Convert the card name to lowercase snake_case for both filenames, for example `arcadian_cadet.json` and `arcadian_cadet.png`.
+5. Write one JSON object per card and one matching artwork image in `import/cards/combatants`. Convert the card name to lowercase snake_case for both filenames, for example `arcadian_cadet.json` and `arcadian_cadet.png`.
 6. Crop attached or rendered card images to the artwork region only. Do not copy the full card image or include the title, cost, health, stat row, rarity, background, proficiency, keyword, flavor-text, additional-information, or card-border areas.
    - Use Pillow for splitting, cropping, and saving the final artwork PNG.
    - Trim to the character or scene silhouette and remove all surrounding card-frame padding.
