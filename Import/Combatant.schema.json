@@ -8,8 +8,9 @@
   "required": [
     "name",
     "cost",
-    "health",
     "image",
+    "health",
+    "power",
     "range",
     "movement_speed",
     "upkeep",
@@ -29,13 +30,16 @@
     "cost": {
       "type": "integer"
     },
+    "image": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*\\.[a-z0-9]+$"
+    },
     "health": {
       "type": "integer",
       "minimum": 0
     },
-    "image": {
-      "type": "string",
-      "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*\\.[a-z0-9]+$"
+      "power": {
+      "type": "integer"
     },
     "range": {
       "type": "integer",

@@ -38,6 +38,7 @@ disable-model-invocation: false
    - name
    - cost
    - health
+   - power
    - image
    - range
    - movement_speed
