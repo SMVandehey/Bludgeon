@@ -30,10 +30,6 @@ disable-model-invocation: false
 - Document exact source-pixel crop coordinates for every layout. Do not replace known bounds with visual-only estimates.
 - Inspect the exported image edges after cropping; re-crop when any card border, frame, text, or unrelated padding remains.
 
-## OCR Tool
-
-- An external OCR tool is not necessary for this skill. Visual inception of the card image is sufficient for transcription.
-
 ## Conversion Procedure
 
 1. Obtain the source PDF locally. Keep the original filename, unless a clearer output name is supplied.
