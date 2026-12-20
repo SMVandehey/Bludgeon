@@ -12,7 +12,7 @@ The combatant JSON schema at `Import/Combatant.schema.json` is the authoritative
 | Cost | `cost` | Integer card cost. |
 | Image | `image` | Artwork filename, conventionally lowercase snake_case. |
 | Health | `health` | Integer health value (minimum 0). |
-| Power | `power` | Integer power value (minimum 0). |
+| Power | `power` | Integer power value. |
 | Range | `range` | Integer range value (minimum 0). |
 | Movement Speed | `movement_speed` | Integer movement value (minimum 0). |
 | Upkeep | `upkeep` | Integer upkeep value. |

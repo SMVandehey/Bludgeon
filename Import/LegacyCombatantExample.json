@@ -1,12 +1,13 @@
 {
   "name": "Arcadian Cadet",
   "cost": 5,
-  "health": 5,
   "image": "arcadian_cadet.png",
+  "health": 5,
+  "power": 2,
   "range": 2,
   "movement_speed": 2,
-  "upkeep": 2,
-  "research": -1,
+  "upkeep": -1,
+  "research": -0,
   "rarity": "C",
   "background": {
     "country": "Arcadian",
